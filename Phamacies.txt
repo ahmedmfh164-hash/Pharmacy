@@ -1,0 +1,14 @@
+El Seif Pharmacy#//#Al Arish Center#//#Panadol,Brufen,Aspirin,Insulin Lantus,Insulin Humalog,Concor,Plavix,Cardura
+Al Amal Pharmacy#//#Street 5#//#Panadol,Paracetamol,Insulin Actrapid,Insulin Mixtard,Atacand,Lasix,Nitroglycerin
+City Pharmacy#//#Street 1#//#Brufen,Augmentin,Insulin Lantus,Cardiovasc,Concor,Plavix
+Nile Pharmacy#//#Corniche Road#//#Panadol Extra,Insulin Humulin R,Insulin Levemir,Amlodipine,Atorvastatin,Lasix
+Green Care Pharmacy#//#Hospital Street#//#Aspirin,Brufen,Insulin NovoRapid,Insulin Tresiba,Bisoprolol,Concor,Nitroglycerin
+Shifa Pharmacy#//#Market Street#//#Paracetamol,Insulin Mixtard,Insulin Actrapid,Enalapril,Cardura,Plavix
+Al Noor Pharmacy#//#Old City#//#Panadol,Insulin Lantus,Insulin Humalog,Losartan,Lasix,Aspirin
+MedCare Pharmacy#//#Main Road#//#Brufen,Insulin Levemir,Insulin NovoRapid,Atorvastatin,Concor,Clopidogrel
+El Salam Pharmacy#//#Beach Street#//#Panadol,Insulin Humulin N,Insulin Mixtard,Amlodipine,Lasix,Nitroglycerin
+Health Plus Pharmacy#//#University Street#//#Aspirin,Brufen,Insulin Lantus,Insulin Actrapid,Bisoprolol,Atacand
+Universal Pharmacy#//#Main Avenue#//#Panadol,Brufen,Augmentin,Insulin Humalog,Concor,Lasix,Plavix
+Nova Pharmacy#//#New City#//#Insulin Lantus,Insulin NovoRapid,Atorvastatin,Amlodipine,Enalapril,Nitroglycerin
+City Health Pharmacy#//#Center Area#//#Panadol,Paracetamol,Insulin Mixtard,Insulin Humulin N,Bisoprolol,Losartan
+WellCare Pharmacy#//#Suburb Area#//#Aspirin,Brufen,Insulin Actrapid,Insulin Levemir,Concor,Cardura,Lasix

@@ -1,0 +1,96 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="Patients">
+      <UniqueIdentifier>{55e5190e-952e-4e1a-8d11-d11c827fdeec}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Medicines">
+      <UniqueIdentifier>{45c665be-03f4-4b4a-bbfa-172939dfcf73}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Core">
+      <UniqueIdentifier>{31f94059-4af6-4cdf-9221-91f0ae07da4c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Pharmacies">
+      <UniqueIdentifier>{82240aa0-e448-4bf4-b375-c4506e98516e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Lib">
+      <UniqueIdentifier>{69c0ed3f-2af3-4362-b3ce-a77146cb8a05}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Log in">
+      <UniqueIdentifier>{0d538340-7b05-4095-8a03-1bdae75ea0d4}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="PHARMACY.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="clsMainPharmacySystem.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsScreen.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Global.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsPatientInfo.h">
+      <Filter>Patients</Filter>
+    </ClInclude>
+    <ClInclude Include="clsPatient.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsPharmacies.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMedicinesList.h">
+      <Filter>Medicines</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMedicine.h">
+      <Filter>Core</Filter>
+    </ClInclude>
+    <ClInclude Include="clsMedicineService.h">
+      <Filter>Medicines</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteMedicine.h">
+      <Filter>Medicines</Filter>
+    </ClInclude>
+    <ClInclude Include="clsUtil.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsString.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDate.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsInputValidate.h">
+      <Filter>Lib</Filter>
+    </ClInclude>
+    <ClInclude Include="clsSignUp.h">
+      <Filter>Log in</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLogin.h">
+      <Filter>Log in</Filter>
+    </ClInclude>
+    <ClInclude Include="clsLocations.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="clsDeleteAccount.h">
+      <Filter>Patients</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>

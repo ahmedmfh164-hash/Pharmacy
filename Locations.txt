@@ -1,0 +1,25 @@
+Al-Arish Street 1#//# 31.125#//#33.810
+Al-Arish Street 5#//# 31.130#//#33.815
+Al-Arish Center#//#31.131#//#33.803
+Cairo Tower#//#30.0459#//#31.2243
+Tahrir Square#//#30.0444#//#31.2357
+Al-Azhar Park#//#30.0410#//#31.2625
+Cairo Festival City#//#30.0299#//#31.4078
+El Arish Hospital#//#31.131#//#33.805
+El Arish University#//#31.129#//#33.820
+El Arish Market#//#31.127#//#33.812
+Bibliotheca Alexandrina#//#31.2089#//#29.9092
+​Citadel of Qaitbay#//#31.2140#//#29.8850
+​Stanly Bridge#//#31.2357#//#29.9481
+​Alexandria City Centre#//#31.1730#//#29.9230
+​Maadi Grand Mall#//#29.9602#//#31.2569
+​City Stars Mall#//#30.0731#//#31.3440
+​Al-Ahly Club Nasr City#//#30.0600#//#31.3350
+​Cairo International Airport#//#30.1219#//#31.4056
+​Al-Masaeed Beach#//#31.1200#//#33.7500
+​Bir Al-Abed Hospital#//#31.0000#//#32.9500
+​Al-Arish Port#//#31.1400#//#33.8200
+​North Sinai Governorate HQ#//#31.1315#//#33.8040
+​Great Pyramid of Giza#//#29.9792#//#31.1342
+​Karnak Temple#//#25.7188#//#32.6573
+​Valley of the Kings#//#25.7401#//#32.6014

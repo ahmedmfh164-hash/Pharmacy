@@ -1,0 +1,38 @@
+Insulin Lantus#//#30#//#350.000000
+Insulin Humalog#//#25#//#320.000000
+Insulin Actrapid#//#40#//#280.000000
+Insulin Mixtard#//#35#//#300.000000
+Insulin NovoRapid#//#20#//#400.000000
+Insulin Levemir#//#22#//#420.000000
+Insulin Tresiba#//#18#//#450.000000
+Insulin Humulin R#//#28#//#290.000000
+Insulin Humulin N#//#26#//#275.000000
+Insulin Lantus#//#30#//#520.000000
+​Insulin Victoza#//#15#//#1200.000000
+​Insulin Toujeo#//#20#//#600.000000
+​Insulin Apidra#//#25#//#350.000000
+​Insulin Mixtard Penfill#//#40#//#410.000000
+Concor (Bisoprolol)#//#60#//#55.000000
+Bisoprolol#//#75#//#45.000000
+Plavix (Clopidogrel)#//#50#//#120.000000
+Clopidogrel#//#55#//#110.000000
+Aspirin Cardio#//#100#//#30.000000
+Atacand (Candesartan)#//#40#//#90.000000
+Losartan#//#85#//#50.000000
+Enalapril#//#100#//#25.000000
+Amlodipine#//#80#//#35.000000
+Atorvastatin#//#90#//#60.000000
+Rosuvastatin#//#70#//#80.000000
+Lasix (Furosemide)#//#70#//#30.000000
+Nitroglycerin#//#55#//#65.000000
+Cardura (Doxazosin)#//#45#//#75.000000
+​Exforge (Amlodipine/Valsartan)#//#50#//#210.000000
+​Brilinta (Ticagrelor)#//#60#//#450.000000
+​Clexane 40mg#//#20#//#110.000000
+​Nebilet (Nebivolol)#//#45#//#145.000000
+​Zestril (Lisinopril)#//#100#//#75.000000
+​Crestor (Rosuvastatin)#//#35#//#280.000000
+​Xarelto (Rivaroxaban)#//#28#//#980.000000
+​Inderal (Propranolol)#//#80#//#45.000000
+​Aldactone (Spironolactone)#//#40#//#60.000000
+​Capoten (Captopril)#//#120#//#30.000000
